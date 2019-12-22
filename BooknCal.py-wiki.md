@@ -1,4 +1,3 @@
-Welcome to the ERICA_2019060346 wiki!
  이 파일은 python3, pyqt5를 이용해 만들었다. 간단한 가계부와 계산기 기능을 파이썬과 pyqt5를 이용한 ui로 구현하였다.
 
  먼저, time, sys를 import해주고 pyqt5사용에 필요한 것을 추가적으로 import해준다. 파일에 정의한 함수는 총 2개로, 현재 날짜와 시간을 알려주는 CurrentTime(), 날짜 + 시간을 인자로 받아 날짜만 return해주는 CurrentDay(str)함수를 구현했다. 가계부의 수입, 지출 내역을 확인할 때 날짜 순으로 편리하게 볼 수 있게 하기 위해 만들었다.
